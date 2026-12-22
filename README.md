@@ -1,4 +1,4 @@
-# iOS app RawLensCam
+# iOS apps RawLensCam and StroboTuner
 
 Privacy policy: No data is collected.
 
